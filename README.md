@@ -1,7 +1,7 @@
 # Georgios Charonitakis
 Senior gameplay developer · Unity & Unreal Engine · Contract work through Guacasoft Ltd
 
-I build the gameplay systems studios get stuck on: combat and AI, progression and economy, player and vehicle controls, unit commands, placement and building systems, gameplay UI, and the tools designers use to iterate. 10+ years of experience in Unity (C#) and Unreal Engine (Blueprints), embedded in studio teams.
+I build the gameplay systems studios get stuck on: combat and AI, progression and economy, player and vehicle controls, unit commands, placement and building systems, gameplay UI, and the tools designers use to iterate. 10+ years of experience, working in Unity (C#) and Unreal Engine (Blueprints), embedded in studio teams.
 
 ## Recent work
 - **Destiny's Divide** (Fobia, Unreal): free-to-play card game in Steam Early Access. Hero abilities, ranked ladder, seasonal rewards, crafting economy, deckbuilding UI, balance tools.
